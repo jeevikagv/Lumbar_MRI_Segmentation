@@ -1,0 +1,22 @@
+name: mras-fpn
+channels:
+  - pytorch
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pytorch
+  - torchvision
+  - torchaudio
+  - cudatoolkit=11.8
+  - pip
+  - pip:
+      - monai
+      - nibabel
+      - SimpleITK
+      - scikit-image
+      - scipy
+      - pandas
+      - matplotlib
+      - seaborn
+      - tqdm
+      - opencv-python
